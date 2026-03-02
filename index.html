@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculadora IMC</title>
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./styles/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <main id="container">
+            <section id="img">
+                <img src="./assets/personal.svg" alt="">
+            </section>
+            <section id="calculator">
+                <form id="form">
+                    <h1 id="title">Calculadora - IMC</h1>
+                    <div class="input-box">
+                        <label for="weight">Peso em KG</label>
+                        <div class="input-field">
+                            <i class="fa-solid fa-weight-hanging"></i>
+                            <input type="number" id="weight" required>
+                            <span>Kg</span>
+                        </div>
+                    </div>
+
+                    <div class="input-box">
+                        <label for="height">Altura em centimetros</label>
+                        <div class="input-field">
+                            <i class="fa-solid fa-ruler"></i>
+                            <input type="number" id="height" required>
+                            <span>m</span>
+                        </div>
+                    </div>
+
+                    <button id="calculate">Calcular</button>
+
+                    <div id="infos" class="hidden">
+                        <div id="result">
+                            <div id="bmi">
+                                <span id="value"></span>
+                                <span>Seu IMC</span>
+                            </div>
+                            <div id="description">
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="more_infos">
+                        <a href="https://mundoeducacao.uol.edu.br/saude-bem-estar/imc.html">
+                            Mais informações sobre IMC <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </form>
+            </section>
+        </main>
+    </body>
+    <script src="./app/main.js"></script>
+</html>
