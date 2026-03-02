@@ -156,3 +156,71 @@ body{
 .hidden{
     display: none;
 }
+
+.normal{
+    color: #16a34a;
+}
+
+.attention{
+    color: #dc2626;
+}
+
+@media (max-width: 1024px) {
+    #img img {
+        width: 25rem;
+    }
+}
+
+@media (max-width: 768px) {
+
+    body {
+        height: auto;
+        padding: 2rem 1rem;
+    }
+
+    #container {
+        flex-direction: column;
+        gap: 2rem;
+        width: 100%;
+    }
+
+    #img img {
+        width: 100%;
+        max-width: 20rem;
+    }
+
+    #calculator {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    #description {
+        width: 100%;
+    }
+
+    #result {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    #title {
+        font-size: 1.8rem;
+    }
+
+    #calculator {
+        padding: 1.5rem;
+    }
+
+    .input-field input {
+        font-size: 1.1rem;
+    }
+
+    #calculate {
+        font-size: 1.1rem;
+    }
+
+}
